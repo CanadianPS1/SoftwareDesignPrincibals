@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/cmake_install.cmake",
+		"/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/_deps/fastgltf-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
