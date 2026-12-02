@@ -29,6 +29,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/bin/"
@@ -42,14 +43,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -58,13 +51,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
       - "CMakeLists.txt:16 (project)"
     message: |
-      The system is: Linux - 7.2.14-arch1-1 - x86_64
+      The system is: Linux - 7.3.5-arch1-1 - x86_64
 ...

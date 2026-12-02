@@ -29,6 +29,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/bin/"
@@ -42,14 +43,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -58,15 +51,16 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "message-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:220 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
-      The system is: Linux - 7.2.14-arch1-1 - x86_64
+      The system is: Linux - 7.3.5-arch1-1 - x86_64
   -
     kind: "find-v1"
     backtrace:
@@ -97,6 +91,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     searched_directories:
@@ -109,6 +104,7 @@ events:
       - "/usr/bin/site_perl/gmake"
       - "/usr/bin/vendor_perl/gmake"
       - "/usr/bin/core_perl/gmake"
+      - "/opt/rocm/bin/gmake"
       - "/home/gunch/.spicetify/gmake"
       - "/home/caio/.spicetify/gmake"
       - "/home/gunch/.local/bin/make"
@@ -120,14 +116,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -136,6 +124,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
@@ -166,6 +155,7 @@ events:
       - "icpx"
       - "icx"
       - "clang++"
+      - "dpclang++"
     candidate_directories:
       - "/home/gunch/.local/bin/"
       - "/usr/local/sbin/"
@@ -176,6 +166,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     searched_directories:
@@ -188,14 +179,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -204,13 +187,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
       - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
       - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
@@ -236,14 +220,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -252,6 +228,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
@@ -274,13 +251,13 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/4.4.5/CompilerIdCXX/a.out
+        /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/4.5.1/CompilerIdCXX/a.out
       
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_AR"
@@ -305,19 +282,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -329,13 +299,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_RANLIB"
@@ -360,19 +331,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -384,13 +348,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_STRIP"
@@ -415,19 +380,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -439,13 +397,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_LINKER"
@@ -470,19 +429,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -494,13 +446,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_NM"
@@ -525,19 +478,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -549,13 +495,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_OBJDUMP"
@@ -580,19 +527,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -604,13 +544,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_OBJCOPY"
@@ -635,19 +576,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/objcopy"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -659,13 +593,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_READELF"
@@ -690,19 +625,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/readelf"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -714,13 +642,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_DLLTOOL"
@@ -745,6 +674,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     searched_directories:
@@ -757,19 +687,12 @@ events:
       - "/usr/bin/site_perl/dlltool"
       - "/usr/bin/vendor_perl/dlltool"
       - "/usr/bin/core_perl/dlltool"
+      - "/opt/rocm/bin/dlltool"
       - "/home/gunch/.spicetify/dlltool"
       - "/home/caio/.spicetify/dlltool"
     found: false
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -781,13 +704,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_ADDR2LINE"
@@ -812,19 +736,12 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     found: "/usr/bin/addr2line"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -836,13 +753,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_TAPI"
@@ -867,6 +785,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     searched_directories:
@@ -879,19 +798,12 @@ events:
       - "/usr/bin/site_perl/tapi"
       - "/usr/bin/vendor_perl/tapi"
       - "/usr/bin/core_perl/tapi"
+      - "/opt/rocm/bin/tapi"
       - "/home/gunch/.spicetify/tapi"
       - "/home/caio/.spicetify/tapi"
     found: false
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -903,13 +815,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
       - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER_AR"
@@ -937,53 +850,16 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     searched_directories:
       - "/usr/bin/gcc-ar-16.2"
-      - "/home/gunch/.local/bin/gcc-ar-16.2"
-      - "/usr/local/sbin/gcc-ar-16.2"
-      - "/usr/local/bin/gcc-ar-16.2"
-      - "/var/lib/flatpak/exports/bin/gcc-ar-16.2"
-      - "/usr/lib/jvm/default/bin/gcc-ar-16.2"
-      - "/usr/bin/site_perl/gcc-ar-16.2"
-      - "/usr/bin/vendor_perl/gcc-ar-16.2"
-      - "/usr/bin/core_perl/gcc-ar-16.2"
-      - "/home/gunch/.spicetify/gcc-ar-16.2"
-      - "/home/caio/.spicetify/gcc-ar-16.2"
       - "/usr/bin/gcc-ar-16"
-      - "/home/gunch/.local/bin/gcc-ar-16"
-      - "/usr/local/sbin/gcc-ar-16"
-      - "/usr/local/bin/gcc-ar-16"
-      - "/var/lib/flatpak/exports/bin/gcc-ar-16"
-      - "/usr/lib/jvm/default/bin/gcc-ar-16"
-      - "/usr/bin/site_perl/gcc-ar-16"
-      - "/usr/bin/vendor_perl/gcc-ar-16"
-      - "/usr/bin/core_perl/gcc-ar-16"
-      - "/home/gunch/.spicetify/gcc-ar-16"
-      - "/home/caio/.spicetify/gcc-ar-16"
       - "/usr/bin/gcc-ar16"
-      - "/home/gunch/.local/bin/gcc-ar16"
-      - "/usr/local/sbin/gcc-ar16"
-      - "/usr/local/bin/gcc-ar16"
-      - "/var/lib/flatpak/exports/bin/gcc-ar16"
-      - "/usr/lib/jvm/default/bin/gcc-ar16"
-      - "/usr/bin/site_perl/gcc-ar16"
-      - "/usr/bin/vendor_perl/gcc-ar16"
-      - "/usr/bin/core_perl/gcc-ar16"
-      - "/home/gunch/.spicetify/gcc-ar16"
-      - "/home/caio/.spicetify/gcc-ar16"
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -995,13 +871,14 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:208 (include)"
       - "CMakeLists.txt:2 (project)"
     mode: "program"
     variable: "CMAKE_CXX_COMPILER_RANLIB"
@@ -1029,53 +906,16 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-16.2"
-      - "/home/gunch/.local/bin/gcc-ranlib-16.2"
-      - "/usr/local/sbin/gcc-ranlib-16.2"
-      - "/usr/local/bin/gcc-ranlib-16.2"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib-16.2"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib-16.2"
-      - "/usr/bin/site_perl/gcc-ranlib-16.2"
-      - "/usr/bin/vendor_perl/gcc-ranlib-16.2"
-      - "/usr/bin/core_perl/gcc-ranlib-16.2"
-      - "/home/gunch/.spicetify/gcc-ranlib-16.2"
-      - "/home/caio/.spicetify/gcc-ranlib-16.2"
       - "/usr/bin/gcc-ranlib-16"
-      - "/home/gunch/.local/bin/gcc-ranlib-16"
-      - "/usr/local/sbin/gcc-ranlib-16"
-      - "/usr/local/bin/gcc-ranlib-16"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib-16"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib-16"
-      - "/usr/bin/site_perl/gcc-ranlib-16"
-      - "/usr/bin/vendor_perl/gcc-ranlib-16"
-      - "/usr/bin/core_perl/gcc-ranlib-16"
-      - "/home/gunch/.spicetify/gcc-ranlib-16"
-      - "/home/caio/.spicetify/gcc-ranlib-16"
       - "/usr/bin/gcc-ranlib16"
-      - "/home/gunch/.local/bin/gcc-ranlib16"
-      - "/usr/local/sbin/gcc-ranlib16"
-      - "/usr/local/bin/gcc-ranlib16"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib16"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib16"
-      - "/usr/bin/site_perl/gcc-ranlib16"
-      - "/usr/bin/vendor_perl/gcc-ranlib16"
-      - "/usr/bin/core_perl/gcc-ranlib16"
-      - "/home/gunch/.spicetify/gcc-ranlib16"
-      - "/home/caio/.spicetify/gcc-ranlib16"
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -1087,6 +927,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
   -
@@ -1098,8 +939,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE"
-      binary: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE"
+      source: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und"
+      binary: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1110,13 +951,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE'
+        Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4c060/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_4c060.dir/build.make CMakeFiles/cmTC_4c060.dir/build
-        make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE'
-        Building CXX object CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_2ecc0/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_2ecc0.dir/build.make CMakeFiles/cmTC_2ecc0.dir/build
+        make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und'
+        Building CXX object CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         Target: x86_64-pc-linux-gnu
@@ -1124,8 +965,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.1 20260810 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4c060.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_4c060.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccEeq5Bv.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_2ecc0.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_2ecc0.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccp6rjMl.s
         GNU C++20 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)
         	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
@@ -1142,14 +983,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 4e9ac8b201f4ca740be09d0c7a39f82f
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4c060.dir/'
-         as -v --64 -o CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccEeq5Bv.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_2ecc0.dir/'
+         as -v --64 -o CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccp6rjMl.s
         GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_4c060
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4c060.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_2ecc0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ecc0.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
@@ -1160,14 +1001,14 @@ events:
         gcc version 16.2.1 20260810 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4c060' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4c060.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5HZQqz.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4c060 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2ecc0' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_2ecc0.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_2ecc0 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         collect2 version 16.2.1 20260810
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5HZQqz.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4c060 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_2ecc0 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         GNU ld (GNU Binutils) 2.47
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4c060' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4c060.'
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_4c060
-        make[1]: Leaving directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2ecc0' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_2ecc0.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_2ecc0
+        make[1]: Leaving directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und'
         
       exitCode: 0
   -
@@ -1206,13 +1047,13 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE']
+        ignore line: [Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4c060/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_4c060.dir/build.make CMakeFiles/cmTC_4c060.dir/build]
-        ignore line: [make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-UuNjpE']
-        ignore line: [Building CXX object CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_2ecc0/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_2ecc0.dir/build.make CMakeFiles/cmTC_2ecc0.dir/build]
+        ignore line: [make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-VR1Und']
+        ignore line: [Building CXX object CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [Target: x86_64-pc-linux-gnu]
@@ -1220,8 +1061,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4c060.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_4c060.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccEeq5Bv.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_2ecc0.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_2ecc0.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccp6rjMl.s]
         ignore line: [GNU C++20 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)]
         ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
@@ -1238,14 +1079,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 4e9ac8b201f4ca740be09d0c7a39f82f]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4c060.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccEeq5Bv.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_2ecc0.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccp6rjMl.s]
         ignore line: [GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_4c060]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4c060.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_2ecc0]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ecc0.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
@@ -1256,13 +1097,13 @@ events:
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4c060' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4c060.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5HZQqz.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4c060 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_2ecc0' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_2ecc0.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_2ecc0 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
-          arg [-plugin] ==> ignore
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> skip value of -plugin
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc5HZQqz.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -1274,11 +1115,11 @@ events:
           arg [--hash-style=gnu] ==> ignore
           arg [-m] ==> ignore
           arg [elf_x86_64] ==> ignore
-          arg [-dynamic-linker] ==> ignore
-          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
           arg [-pie] ==> ignore
-          arg [-o] ==> ignore
-          arg [cmTC_4c060] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_2ecc0] ==> skip value of -o
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
@@ -1290,7 +1131,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -1302,10 +1143,10 @@ events:
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
         ignore line: [collect2 version 16.2.1 20260810]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5HZQqz.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4c060 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5HZQqz.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4c060 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5HZQqz.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4c060 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4c060.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
-        linker tool for 'CXX': /usr/bin/ld -m;elf
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_2ecc0 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_2ecc0 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrQ8h0Q.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_2ecc0 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_2ecc0.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld -m;elf_x86_64
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> [/usr/lib/crtn.o]
@@ -1360,6 +1201,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/include/"
@@ -1384,6 +1226,7 @@ events:
       - "/usr/bin/site_perl/vulkan/vulkan.h"
       - "/usr/bin/vendor_perl/vulkan/vulkan.h"
       - "/usr/bin/core_perl/vulkan/vulkan.h"
+      - "/opt/rocm/bin/vulkan/vulkan.h"
       - "/home/gunch/.spicetify/vulkan/vulkan.h"
       - "/home/caio/.spicetify/vulkan/vulkan.h"
       - "/usr/local/include/vulkan/vulkan.h"
@@ -1391,14 +1234,6 @@ events:
     found: "/usr/include/"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -1410,6 +1245,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1452,6 +1288,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/lib/"
@@ -1476,6 +1313,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/lib/"
@@ -1483,14 +1321,6 @@ events:
     found: "/usr/lib/libvulkan.so"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -1502,6 +1332,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1544,6 +1375,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/bin/"
@@ -1573,14 +1405,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -1589,6 +1413,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1629,6 +1454,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/bin/"
@@ -1658,14 +1484,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -1674,6 +1492,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -1689,7 +1508,7 @@ events:
   -
     kind: "try_compile-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:81 (try_compile)"
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
       - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
       - "/usr/share/cmake/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
       - "/usr/share/cmake/Modules/FindThreads.cmake:226 (_threads_check_libc)"
@@ -1698,8 +1517,8 @@ events:
       - "/usr/lib/cmake/glfw3/glfw3Config.cmake:2 (find_dependency)"
       - "CMakeLists.txt:7 (find_package)"
     directories:
-      source: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-FkObcd"
-      binary: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-FkObcd"
+      source: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-cOMUn2"
+      binary: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-cOMUn2"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1709,17 +1528,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-FkObcd'
+        Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-cOMUn2'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_bcdde/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_bcdde.dir/build.make CMakeFiles/cmTC_bcdde.dir/build
-        make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-FkObcd'
-        Building CXX object CMakeFiles/cmTC_bcdde.dir/src.cxx.o
-        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++20 -o CMakeFiles/cmTC_bcdde.dir/src.cxx.o -c /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-FkObcd/src.cxx
-        Linking CXX executable cmTC_bcdde
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bcdde.dir/link.txt --verbose=1
-        /usr/bin/c++ CMakeFiles/cmTC_bcdde.dir/src.cxx.o -o cmTC_bcdde
-        make[1]: Leaving directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-FkObcd'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_c76ff/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_c76ff.dir/build.make CMakeFiles/cmTC_c76ff.dir/build
+        make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-cOMUn2'
+        Building CXX object CMakeFiles/cmTC_c76ff.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++20 -o CMakeFiles/cmTC_c76ff.dir/src.cxx.o -c /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-cOMUn2/src.cxx
+        Linking CXX executable cmTC_c76ff
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c76ff.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_c76ff.dir/src.cxx.o -o cmTC_c76ff
+        make[1]: Leaving directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-cOMUn2'
         
       exitCode: 0
   -
@@ -1833,14 +1652,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -1849,6 +1660,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2044,6 +1856,22 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
+        path: "/opt/rocm/stbConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/rocm/stb-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/rocm/lib/cps/stb.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/rocm/share/cps/stb.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
         path: "/stbConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -2081,14 +1909,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2097,6 +1917,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2142,6 +1963,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/bin/"
@@ -2171,14 +1993,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2187,6 +2001,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2229,6 +2044,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/bin/"
@@ -2261,14 +2077,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2277,6 +2085,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2292,10 +2101,10 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:769 (find_library)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:819 (_pkg_find_libs)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1285 (_pkg_recalculate)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1302 (_pkg_check_modules_internal)"
       - "/usr/share/cmake/Modules/FindOpenSSL.cmake:297 (pkg_check_modules)"
       - "CMakeLists.txt:29 (find_package)"
     mode: "library"
@@ -2319,14 +2128,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2335,6 +2136,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2352,10 +2154,10 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
-      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:769 (find_library)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:819 (_pkg_find_libs)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1285 (_pkg_recalculate)"
+      - "/usr/share/cmake/Modules/FindPkgConfig.cmake:1302 (_pkg_check_modules_internal)"
       - "/usr/share/cmake/Modules/FindOpenSSL.cmake:297 (pkg_check_modules)"
       - "CMakeLists.txt:29 (find_package)"
     mode: "library"
@@ -2379,14 +2181,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2395,6 +2189,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2448,6 +2243,8 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/include/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/include/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/include/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/include/"
@@ -2484,14 +2281,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2500,6 +2289,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2565,6 +2355,9 @@ events:
       - "/usr/bin/core_perl/lib/"
       - "/usr/bin/core_perl/lib64/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib64/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/lib/"
       - "/home/gunch/.spicetify/lib64/"
       - "/home/gunch/.spicetify/"
@@ -2620,14 +2413,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2636,6 +2421,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2699,6 +2485,9 @@ events:
       - "/usr/bin/core_perl/lib/"
       - "/usr/bin/core_perl/lib64/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/lib/"
+      - "/opt/rocm/bin/lib64/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/lib/"
       - "/home/gunch/.spicetify/lib64/"
       - "/home/gunch/.spicetify/"
@@ -2750,14 +2539,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2766,6 +2547,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -2891,14 +2673,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -2907,6 +2681,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3113,6 +2888,22 @@ events:
         mode: "cps"
         reason: "no_exist"
       -
+        path: "/opt/rocm/fastgltfConfig.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/rocm/fastgltf-config.cmake"
+        mode: "config"
+        reason: "no_exist"
+      -
+        path: "/opt/rocm/lib/cps/fastgltf.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
+        path: "/opt/rocm/share/cps/fastgltf.cps"
+        mode: "cps"
+        reason: "no_exist"
+      -
         path: "/fastgltfConfig.cmake"
         mode: "config"
         reason: "no_exist"
@@ -3159,14 +2950,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -3175,6 +2958,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3212,19 +2996,12 @@ events:
       - "xlc"
       - "icx"
       - "clang"
+      - "dpclang"
     candidate_directories:
       - "/usr/bin/"
     found: "/usr/bin/cc"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -3236,6 +3013,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3251,8 +3029,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
       - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
       - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
@@ -3278,14 +3056,6 @@ events:
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -3294,6 +3064,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3328,13 +3099,13 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/4.4.5/CompilerIdC/a.out
+        /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/4.5.1/CompilerIdC/a.out
       
   -
     kind: "find-v1"
     backtrace:
       - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
       - "build/_deps/fastgltf-src/CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER_AR"
@@ -3362,6 +3133,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/bin/"
@@ -3383,100 +3155,11 @@ events:
       - "/opt/"
     searched_directories:
       - "/usr/bin/gcc-ar-16.2"
-      - "/home/gunch/.local/bin/gcc-ar-16.2"
-      - "/usr/local/sbin/gcc-ar-16.2"
-      - "/usr/local/bin/gcc-ar-16.2"
-      - "/var/lib/flatpak/exports/bin/gcc-ar-16.2"
-      - "/usr/lib/jvm/default/bin/gcc-ar-16.2"
-      - "/usr/bin/site_perl/gcc-ar-16.2"
-      - "/usr/bin/vendor_perl/gcc-ar-16.2"
-      - "/usr/bin/core_perl/gcc-ar-16.2"
-      - "/home/gunch/.spicetify/gcc-ar-16.2"
-      - "/home/caio/.spicetify/gcc-ar-16.2"
-      - "/usr/local/bin/gcc-ar-16.2"
-      - "/usr/local/sbin/gcc-ar-16.2"
-      - "/usr/local/gcc-ar-16.2"
-      - "/usr/bin/gcc-ar-16.2"
-      - "/usr/sbin/gcc-ar-16.2"
-      - "/usr/gcc-ar-16.2"
-      - "/bin/gcc-ar-16.2"
-      - "/sbin/gcc-ar-16.2"
-      - "/usr/X11R6/bin/gcc-ar-16.2"
-      - "/usr/X11R6/sbin/gcc-ar-16.2"
-      - "/usr/X11R6/gcc-ar-16.2"
-      - "/usr/pkg/bin/gcc-ar-16.2"
-      - "/usr/pkg/sbin/gcc-ar-16.2"
-      - "/usr/pkg/gcc-ar-16.2"
-      - "/opt/bin/gcc-ar-16.2"
-      - "/opt/sbin/gcc-ar-16.2"
-      - "/opt/gcc-ar-16.2"
       - "/usr/bin/gcc-ar-16"
-      - "/home/gunch/.local/bin/gcc-ar-16"
-      - "/usr/local/sbin/gcc-ar-16"
-      - "/usr/local/bin/gcc-ar-16"
-      - "/var/lib/flatpak/exports/bin/gcc-ar-16"
-      - "/usr/lib/jvm/default/bin/gcc-ar-16"
-      - "/usr/bin/site_perl/gcc-ar-16"
-      - "/usr/bin/vendor_perl/gcc-ar-16"
-      - "/usr/bin/core_perl/gcc-ar-16"
-      - "/home/gunch/.spicetify/gcc-ar-16"
-      - "/home/caio/.spicetify/gcc-ar-16"
-      - "/usr/local/bin/gcc-ar-16"
-      - "/usr/local/sbin/gcc-ar-16"
-      - "/usr/local/gcc-ar-16"
-      - "/usr/bin/gcc-ar-16"
-      - "/usr/sbin/gcc-ar-16"
-      - "/usr/gcc-ar-16"
-      - "/bin/gcc-ar-16"
-      - "/sbin/gcc-ar-16"
-      - "/usr/X11R6/bin/gcc-ar-16"
-      - "/usr/X11R6/sbin/gcc-ar-16"
-      - "/usr/X11R6/gcc-ar-16"
-      - "/usr/pkg/bin/gcc-ar-16"
-      - "/usr/pkg/sbin/gcc-ar-16"
-      - "/usr/pkg/gcc-ar-16"
-      - "/opt/bin/gcc-ar-16"
-      - "/opt/sbin/gcc-ar-16"
-      - "/opt/gcc-ar-16"
       - "/usr/bin/gcc-ar16"
-      - "/home/gunch/.local/bin/gcc-ar16"
-      - "/usr/local/sbin/gcc-ar16"
-      - "/usr/local/bin/gcc-ar16"
-      - "/var/lib/flatpak/exports/bin/gcc-ar16"
-      - "/usr/lib/jvm/default/bin/gcc-ar16"
-      - "/usr/bin/site_perl/gcc-ar16"
-      - "/usr/bin/vendor_perl/gcc-ar16"
-      - "/usr/bin/core_perl/gcc-ar16"
-      - "/home/gunch/.spicetify/gcc-ar16"
-      - "/home/caio/.spicetify/gcc-ar16"
-      - "/usr/local/bin/gcc-ar16"
-      - "/usr/local/sbin/gcc-ar16"
-      - "/usr/local/gcc-ar16"
-      - "/usr/bin/gcc-ar16"
-      - "/usr/sbin/gcc-ar16"
-      - "/usr/gcc-ar16"
-      - "/bin/gcc-ar16"
-      - "/sbin/gcc-ar16"
-      - "/usr/X11R6/bin/gcc-ar16"
-      - "/usr/X11R6/sbin/gcc-ar16"
-      - "/usr/X11R6/gcc-ar16"
-      - "/usr/pkg/bin/gcc-ar16"
-      - "/usr/pkg/sbin/gcc-ar16"
-      - "/usr/pkg/gcc-ar16"
-      - "/opt/bin/gcc-ar16"
-      - "/opt/sbin/gcc-ar16"
-      - "/opt/gcc-ar16"
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -3488,6 +3171,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3503,8 +3187,8 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
-      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:33 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCCompiler.cmake:202 (include)"
       - "build/_deps/fastgltf-src/CMakeLists.txt:7 (project)"
     mode: "program"
     variable: "CMAKE_C_COMPILER_RANLIB"
@@ -3532,6 +3216,7 @@ events:
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
+      - "/opt/rocm/bin/"
       - "/home/gunch/.spicetify/"
       - "/home/caio/.spicetify/"
       - "/usr/local/bin/"
@@ -3553,100 +3238,11 @@ events:
       - "/opt/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-16.2"
-      - "/home/gunch/.local/bin/gcc-ranlib-16.2"
-      - "/usr/local/sbin/gcc-ranlib-16.2"
-      - "/usr/local/bin/gcc-ranlib-16.2"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib-16.2"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib-16.2"
-      - "/usr/bin/site_perl/gcc-ranlib-16.2"
-      - "/usr/bin/vendor_perl/gcc-ranlib-16.2"
-      - "/usr/bin/core_perl/gcc-ranlib-16.2"
-      - "/home/gunch/.spicetify/gcc-ranlib-16.2"
-      - "/home/caio/.spicetify/gcc-ranlib-16.2"
-      - "/usr/local/bin/gcc-ranlib-16.2"
-      - "/usr/local/sbin/gcc-ranlib-16.2"
-      - "/usr/local/gcc-ranlib-16.2"
-      - "/usr/bin/gcc-ranlib-16.2"
-      - "/usr/sbin/gcc-ranlib-16.2"
-      - "/usr/gcc-ranlib-16.2"
-      - "/bin/gcc-ranlib-16.2"
-      - "/sbin/gcc-ranlib-16.2"
-      - "/usr/X11R6/bin/gcc-ranlib-16.2"
-      - "/usr/X11R6/sbin/gcc-ranlib-16.2"
-      - "/usr/X11R6/gcc-ranlib-16.2"
-      - "/usr/pkg/bin/gcc-ranlib-16.2"
-      - "/usr/pkg/sbin/gcc-ranlib-16.2"
-      - "/usr/pkg/gcc-ranlib-16.2"
-      - "/opt/bin/gcc-ranlib-16.2"
-      - "/opt/sbin/gcc-ranlib-16.2"
-      - "/opt/gcc-ranlib-16.2"
       - "/usr/bin/gcc-ranlib-16"
-      - "/home/gunch/.local/bin/gcc-ranlib-16"
-      - "/usr/local/sbin/gcc-ranlib-16"
-      - "/usr/local/bin/gcc-ranlib-16"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib-16"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib-16"
-      - "/usr/bin/site_perl/gcc-ranlib-16"
-      - "/usr/bin/vendor_perl/gcc-ranlib-16"
-      - "/usr/bin/core_perl/gcc-ranlib-16"
-      - "/home/gunch/.spicetify/gcc-ranlib-16"
-      - "/home/caio/.spicetify/gcc-ranlib-16"
-      - "/usr/local/bin/gcc-ranlib-16"
-      - "/usr/local/sbin/gcc-ranlib-16"
-      - "/usr/local/gcc-ranlib-16"
-      - "/usr/bin/gcc-ranlib-16"
-      - "/usr/sbin/gcc-ranlib-16"
-      - "/usr/gcc-ranlib-16"
-      - "/bin/gcc-ranlib-16"
-      - "/sbin/gcc-ranlib-16"
-      - "/usr/X11R6/bin/gcc-ranlib-16"
-      - "/usr/X11R6/sbin/gcc-ranlib-16"
-      - "/usr/X11R6/gcc-ranlib-16"
-      - "/usr/pkg/bin/gcc-ranlib-16"
-      - "/usr/pkg/sbin/gcc-ranlib-16"
-      - "/usr/pkg/gcc-ranlib-16"
-      - "/opt/bin/gcc-ranlib-16"
-      - "/opt/sbin/gcc-ranlib-16"
-      - "/opt/gcc-ranlib-16"
       - "/usr/bin/gcc-ranlib16"
-      - "/home/gunch/.local/bin/gcc-ranlib16"
-      - "/usr/local/sbin/gcc-ranlib16"
-      - "/usr/local/bin/gcc-ranlib16"
-      - "/var/lib/flatpak/exports/bin/gcc-ranlib16"
-      - "/usr/lib/jvm/default/bin/gcc-ranlib16"
-      - "/usr/bin/site_perl/gcc-ranlib16"
-      - "/usr/bin/vendor_perl/gcc-ranlib16"
-      - "/usr/bin/core_perl/gcc-ranlib16"
-      - "/home/gunch/.spicetify/gcc-ranlib16"
-      - "/home/caio/.spicetify/gcc-ranlib16"
-      - "/usr/local/bin/gcc-ranlib16"
-      - "/usr/local/sbin/gcc-ranlib16"
-      - "/usr/local/gcc-ranlib16"
-      - "/usr/bin/gcc-ranlib16"
-      - "/usr/sbin/gcc-ranlib16"
-      - "/usr/gcc-ranlib16"
-      - "/bin/gcc-ranlib16"
-      - "/sbin/gcc-ranlib16"
-      - "/usr/X11R6/bin/gcc-ranlib16"
-      - "/usr/X11R6/sbin/gcc-ranlib16"
-      - "/usr/X11R6/gcc-ranlib16"
-      - "/usr/pkg/bin/gcc-ranlib16"
-      - "/usr/pkg/sbin/gcc-ranlib16"
-      - "/usr/pkg/gcc-ranlib16"
-      - "/opt/bin/gcc-ranlib16"
-      - "/opt/sbin/gcc-ranlib16"
-      - "/opt/gcc-ranlib16"
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -3658,6 +3254,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"
@@ -3679,8 +3276,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0"
-      binary: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0"
+      source: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC"
+      binary: "/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -3690,13 +3287,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0'
+        Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_307c2/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_307c2.dir/build.make CMakeFiles/cmTC_307c2.dir/build
-        make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0'
-        Building C object CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ab7c2/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_ab7c2.dir/build.make CMakeFiles/cmTC_ab7c2.dir/build
+        make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC'
+        Building C object CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         Target: x86_64-pc-linux-gnu
@@ -3704,8 +3301,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.1 20260810 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_307c2.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_307c2.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccfY1igq.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ab7c2.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_ab7c2.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/cckwmq3E.s
         GNU C23 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)
         	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
@@ -3719,14 +3316,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_307c2.dir/'
-         as -v --64 -o CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o /tmp/ccfY1igq.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ab7c2.dir/'
+         as -v --64 -o CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o /tmp/cckwmq3E.s
         GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_307c2
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_307c2.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_ab7c2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ab7c2.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
@@ -3737,14 +3334,14 @@ events:
         gcc version 16.2.1 20260810 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_307c2' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_307c2.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc515hU0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_307c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ab7c2' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ab7c2.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccn489Oe.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ab7c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         collect2 version 16.2.1 20260810
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc515hU0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_307c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccn489Oe.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ab7c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         GNU ld (GNU Binutils) 2.47
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_307c2' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_307c2.'
-        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -o cmTC_307c2
-        make[1]: Leaving directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ab7c2' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ab7c2.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -o cmTC_ab7c2
+        make[1]: Leaving directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC'
         
       exitCode: 0
   -
@@ -3777,13 +3374,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0']
+        ignore line: [Change Dir: '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_307c2/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_307c2.dir/build.make CMakeFiles/cmTC_307c2.dir/build]
-        ignore line: [make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-lGd1J0']
-        ignore line: [Building C object CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ab7c2/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_ab7c2.dir/build.make CMakeFiles/cmTC_ab7c2.dir/build]
+        ignore line: [make[1]: Entering directory '/home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/CMakeFiles/CMakeScratch/TryCompile-T8R1dC']
+        ignore line: [Building C object CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [Target: x86_64-pc-linux-gnu]
@@ -3791,8 +3388,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_307c2.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_307c2.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccfY1igq.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ab7c2.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_ab7c2.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/cckwmq3E.s]
         ignore line: [GNU C23 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)]
         ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
@@ -3806,14 +3403,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_307c2.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o /tmp/ccfY1igq.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ab7c2.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o /tmp/cckwmq3E.s]
         ignore line: [GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_307c2]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_307c2.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_ab7c2]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ab7c2.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
@@ -3824,13 +3421,13 @@ events:
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_307c2' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_307c2.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc515hU0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_307c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ab7c2' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ab7c2.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccn489Oe.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ab7c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
-          arg [-plugin] ==> ignore
-          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> ignore
+          arg [-plugin] ==> ignore, skip following value
+          arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> skip value of -plugin
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/cc515hU0.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccn489Oe.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -3842,11 +3439,11 @@ events:
           arg [--hash-style=gnu] ==> ignore
           arg [-m] ==> ignore
           arg [elf_x86_64] ==> ignore
-          arg [-dynamic-linker] ==> ignore
-          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-dynamic-linker] ==> ignore, skip following value
+          arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
           arg [-pie] ==> ignore
-          arg [-o] ==> ignore
-          arg [cmTC_307c2] ==> ignore
+          arg [-o] ==> ignore, skip following value
+          arg [cmTC_ab7c2] ==> skip value of -o
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
@@ -3858,7 +3455,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
           arg [-latomic_asneeded] ==> lib [atomic_asneeded]
@@ -3868,10 +3465,10 @@ events:
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
         ignore line: [collect2 version 16.2.1 20260810]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc515hU0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_307c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc515hU0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_307c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cc515hU0.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_307c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_307c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
-        linker tool for 'C': /usr/bin/ld -m;elf
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccn489Oe.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ab7c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccn489Oe.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ab7c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccn489Oe.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ab7c2 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ab7c2.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        linker tool for 'C': /usr/bin/ld -m;elf_x86_64
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> [/usr/lib/crtn.o]
@@ -4008,17 +3605,9 @@ events:
     found:
       path: "/usr/lib/cmake/simdjson/simdjson-config.cmake"
       mode: "config"
-      version: "5.0.5"
+      version: "5.2.0"
     search_context:
       ENV{PATH}:
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
-        - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
         - "/home/gunch/.local/bin"
@@ -4030,6 +3619,7 @@ events:
         - "/usr/bin/site_perl"
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
+        - "/opt/rocm/bin"
         - "/home/gunch/.spicetify"
         - "/home/caio/.spicetify"
       CMAKE_INSTALL_PREFIX: "/usr/local"

@@ -218,7 +218,12 @@ _deps/fastgltf-build/CMakeFiles/fastgltf.dir/src/io.cpp.o: \
  /usr/include/libintl.h /usr/include/c++/16/bits/codecvt.h \
  /usr/include/c++/16/bits/locale_facets_nonio.tcc \
  /usr/include/c++/16/bits/locale_conv.h \
- /usr/include/c++/16/bits/quoted_string.h /usr/include/c++/16/cmath \
+ /usr/include/c++/16/bits/quoted_string.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
+ /usr/include/c++/16/stdlib.h /usr/include/c++/16/cmath \
  /usr/include/math.h /usr/include/bits/math-vector.h \
  /usr/include/bits/libm-simd-decl-stubs.h \
  /usr/include/bits/flt-eval-method.h /usr/include/bits/fp-logb.h \
@@ -249,11 +254,6 @@ _deps/fastgltf-build/CMakeFiles/fastgltf.dir/src/io.cpp.o: \
  /usr/include/c++/16/bits/hashtable.h \
  /usr/include/c++/16/bits/hashtable_policy.h \
  /usr/include/c++/16/bits/node_handle.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
- /usr/include/c++/16/stdlib.h \
  /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/_deps/fastgltf-src/include/fastgltf/core.hpp \
  /usr/include/c++/16/fstream \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/basic_file.h \

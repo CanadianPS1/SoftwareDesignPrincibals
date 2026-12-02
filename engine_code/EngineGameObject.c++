@@ -1,6 +1,6 @@
 #include "EngineGameObject.hpp"
 namespace engine{
-    glm::mat4 TransformComponent::mat4(){
+    glm::mat4 TransformComponent::mat4() const{
         const float c3 = glm::cos(rotation.z);
         const float s3 = glm::sin(rotation.z);
         const float c2 = glm::cos(rotation.x);
@@ -25,7 +25,7 @@ namespace engine{
             },{translation.x, translation.y, translation.z, 1.0f}
         };
     }
-    glm::mat3 TransformComponent::normalMatrix(){
+    glm::mat3 TransformComponent::normalMatrix() const{
         const float c3 = glm::cos(rotation.z);
         const float s3 = glm::sin(rotation.z);
         const float c2 = glm::cos(rotation.x);
@@ -55,11 +55,11 @@ namespace engine{
                 for(int z = -radius; z <= radius; z++) if(x * x + y * y + z * z <= radius * radius) verticies.push_back({x, y, z});
         hitBoxs.push_back(verticies);
     }
-    // void EngineGameObject::CreateSquareHitbox(int x, int y, int z, int height){
-    //     std::vector<glm::vec3> verticies;
-    //     for(int i = x; i <= y; i++)
-    //         for(int j = x; j <= z; j++)
-    //             for(int k = 0; k <= height; k++) if() verticies.push_back({i, j, k});
-    //     hitBoxs.push_back(verticies);
-    // }
+    void EngineGameObject::CreateSquareHitbox(int x, int y, int z, int height){
+        std::vector<glm::vec3> verticies;
+        for(int i = x; i <= y; i++)
+            for(int j = x; j <= z; j++)
+                for(int k = 0; k <= height; k++) verticies.push_back({i, j, k});
+        hitBoxs.push_back(verticies);
+    }
 }

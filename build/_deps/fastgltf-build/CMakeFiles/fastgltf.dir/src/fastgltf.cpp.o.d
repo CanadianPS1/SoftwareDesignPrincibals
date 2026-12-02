@@ -255,18 +255,18 @@ _deps/fastgltf-build/CMakeFiles/fastgltf.dir/src/fastgltf.cpp.o: \
  /usr/include/c++/16/semaphore /usr/include/c++/16/bits/semaphore_base.h \
  /usr/include/c++/16/bits/atomic_timed_wait.h \
  /usr/include/c++/16/bits/this_thread_sleep.h /usr/include/sys/time.h \
- /usr/include/c++/16/condition_variable /usr/include/c++/16/algorithm \
+ /usr/include/c++/16/condition_variable \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
+ /usr/include/c++/16/stdlib.h /usr/include/c++/16/algorithm \
  /usr/include/c++/16/bits/stl_algo.h \
  /usr/include/c++/16/bits/algorithmfwd.h \
  /usr/include/c++/16/bits/stl_heap.h \
  /usr/include/c++/16/bits/uniform_int_dist.h \
  /usr/include/c++/16/bits/ranges_algo.h \
  /usr/include/c++/16/pstl/glue_algorithm_defs.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
- /usr/include/c++/16/stdlib.h \
  /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/_deps/fastgltf-src/include/fastgltf/core.hpp \
  /home/gunch/Documents/GitHub/SoftwareDesignPrincibals/build/_deps/fastgltf-src/include/fastgltf/base64.hpp \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/nmmintrin.h \

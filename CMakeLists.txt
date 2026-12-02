@@ -62,8 +62,6 @@ file(GLOB_RECURSE SOURCE_FILES
 	"engine_code/*.c++"
 	"engine_code/*.hpp"
 	"engine_code/*.cpp"
-	"src/*.c++"
-	"src/*.hpp"
 )
 execute_process(
 	COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/compile.sh

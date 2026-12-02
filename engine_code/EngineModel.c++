@@ -1,12 +1,9 @@
-#include <algorithm>
 #include <filesystem>
 #include <cassert>
 #include <cstddef>
 #include <memory>
-#include <stdexcept>
 #include <algorithm>
 #include <stdexcept>
-#include <iostream>
 #include <vulkan/vulkan_core.h>
 #include <cstring>
 #define GLM_ENABLE_EXPERIMENTAL
@@ -18,6 +15,7 @@
 #include <stb/stb_image.h>
 #include "EngineModel.hpp"
 #include "EngineUtils.hpp"
+#include "EngineConvexHull.hpp"
 namespace std{
     template<>
     struct hash<engine::EngineModel::Vertex>{
@@ -91,7 +89,10 @@ namespace engine{
         VkDeviceSize bufferSize = sizeof(vertices[0]) * vertexCount;
         uint32_t vertexSize = sizeof(vertices[0]);
         EngineBuffer stagingBuffer{
-            engineDevice, vertexSize, vertexCount, VK_BUFFER_USAGE_TRANSFER_SRC_BIT,
+            engineDevice, 
+            vertexSize, 
+            vertexCount,
+             VK_BUFFER_USAGE_TRANSFER_SRC_BIT,
             VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT | VK_MEMORY_PROPERTY_HOST_COHERENT_BIT
         };
         stagingBuffer.map();
@@ -162,7 +163,7 @@ namespace engine{
     void EngineModel::Builder::loadModel(const std::string &filepath){
         auto extension = std::filesystem::path(filepath).extension().string();
         std::transform(extension.begin(),extension.end(),extension.begin(),[](unsigned char c){return std::tolower(c);});
-        if(std::filesystem::path(filepath).extension() == ".png"){
+        if(extension == ".png"){
             vertices.clear();
             indices.clear();
             textures.clear();
@@ -170,59 +171,42 @@ namespace engine{
             int width,height,channels;
             stbi_uc* pixels = stbi_load(filepath.c_str(),&width,&height,&channels,STBI_rgb_alpha);
             if(!pixels) throw std::runtime_error("Failed to load PNG");
+            DecodedTexture texture{};
+            texture.width = width;
+            texture.height = height;
+            texture.pixels.assign(pixels,pixels + static_cast<size_t>(width) * height * 4);
+            stbi_image_free(pixels);
+            textures.push_back(std::move(texture));
+            float aspect = static_cast<float>(width) / height;
+            float halfWidth = aspect >= 1.f ? 0.5f : aspect * 0.5f;
+            float halfHeight = aspect >= 1.f ? 0.5f / aspect : 0.5f;
+            vertices.resize(4);
+            vertices[0].position = {-halfWidth,halfHeight,0.f};
+            vertices[1].position = {halfWidth,halfHeight,0.f};
+            vertices[2].position = {halfWidth,-halfHeight,0.f};
+            vertices[3].position = {-halfWidth,-halfHeight,0.f};
+            vertices[0].uv = {0.f,0.f};
+            vertices[1].uv = {1.f,0.f};
+            vertices[2].uv = {1.f,1.f};
+            vertices[3].uv = {0.f,1.f};
+            for(auto& vertex : vertices){
+                vertex.color = {1.f,1.f,1.f};
+                vertex.normal = {0.f,0.f,1.f};
+            }
+            indices = {0,1,2,0,2,3};
             Primitive modelPrimitive{};
             modelPrimitive.firstVertex = 0;
             modelPrimitive.firstIndex = 0;
-            for(int y = 0; y < height; y++){
-                for(int x = 0; x < width; x++){
-                    int pixelIndex = (y * width + x) * 4;
-                    float alpha = pixels[pixelIndex + 3] / 255.f;
-                    if(alpha == 0.f) continue;
-                    glm::vec3 color{
-                        pixels[pixelIndex] / 255.f,
-                        pixels[pixelIndex + 1] / 255.f,
-                        pixels[pixelIndex + 2] / 255.f
-                    };
-                    float x0 = static_cast<float>(x) / width - 0.5f;
-                    float x1 = static_cast<float>(x + 1) / width - 0.5f;
-                    float y0 = (static_cast<float>(height) * 0.5f - y) / width;
-                    float y1 = (static_cast<float>(height) * 0.5f - y - 1.f) / width;
-                    uint32_t baseVertex = static_cast<uint32_t>(vertices.size());
-                    vertices.resize(vertices.size() + 4);
-                    vertices[baseVertex].position = {x0,y0,0.f};
-                    vertices[baseVertex + 1].position = {x1,y0,0.f};
-                    vertices[baseVertex + 2].position = {x1,y1,0.f};
-                    vertices[baseVertex + 3].position = {x0,y1,0.f};
-                    for(uint32_t i = 0; i < 4; i++){
-                        vertices[baseVertex + i].color = color;
-                        vertices[baseVertex + i].normal = {0.f,0.f,1.f};
-                    }
-                    indices.insert(indices.end(),{
-                        baseVertex,baseVertex + 1,baseVertex + 2,
-                        baseVertex,baseVertex + 2,baseVertex + 3
-                    });
-                }
-            }
-            stbi_image_free(pixels);
-            modelPrimitive.vertexCount = static_cast<uint32_t>(vertices.size());
-            modelPrimitive.indexCount = static_cast<uint32_t>(indices.size());
-            constexpr uint32_t trianglesPerBatch = 85;
-            uint32_t triangleCount = modelPrimitive.indexCount / 3;
-            for(uint32_t firstTriangle = 0; firstTriangle < triangleCount; firstTriangle += trianglesPerBatch){
-                uint32_t count = std::min(trianglesPerBatch,triangleCount - firstTriangle);
-                glm::vec3 minBounds{std::numeric_limits<float>::max()};
-                glm::vec3 maxBounds{std::numeric_limits<float>::lowest()};
-                for(uint32_t i = 0; i < count * 3; i++){
-                    uint32_t vertexIndex = indices[firstTriangle * 3 + i];
-                    const auto& position = vertices[vertexIndex].position;
-                    minBounds = glm::min(minBounds,position);
-                    maxBounds = glm::max(maxBounds,position);
-                }
-                glm::vec3 center = (minBounds + maxBounds) * 0.5f;
-                float radius = glm::length(maxBounds - center);
-                modelPrimitive.batchBounds.push_back({glm::vec4(center,radius)});
-            }
-            if(modelPrimitive.indexCount > 0) primitives.push_back(modelPrimitive);
+            modelPrimitive.vertexCount = 4;
+            modelPrimitive.indexCount = 6;
+            modelPrimitive.textureIndex = 0;
+            glm::vec3 center{0.f};
+            float radius = glm::length(glm::vec3(halfWidth,halfHeight,0.f));
+            modelPrimitive.batchBounds.push_back({glm::vec4(center,radius)});
+            std::vector<glm::vec3> positions;
+            for(const auto& vertex : vertices) positions.push_back(vertex.position);
+            modelPrimitive.convexHull.Generate(positions);
+            primitives.push_back(std::move(modelPrimitive));
             return;
         }
         fastgltf::Parser parser;
@@ -272,7 +256,6 @@ namespace engine{
                         fastgltf::iterateAccessorWithIndex<fastgltf::math::fvec4>(asset, accessor, [&](auto c, std::size_t i){
                             vertices[baseVertex + i].color = {c.x() * color.x(), c.y() * color.y(), c.z() * color.z()};
                         });
-                    
                 }
                 fastgltf::iterateAccessorWithIndex<fastgltf::math::fvec3>(asset,positionAccessor,[&](auto pos,std::size_t i){
                     vertices[baseVertex + i].position = {pos.x(),pos.y(),pos.z()};
@@ -293,7 +276,6 @@ namespace engine{
                             uv.x(),
                             uv.y()};
                     });
-                
                 if(primitive.indicesAccessor.has_value())
                     fastgltf::iterateAccessor<std::uint32_t>(asset,asset.accessors[*primitive.indicesAccessor],[&](uint32_t index){
                         indices.push_back(baseVertex + index);
@@ -316,7 +298,11 @@ namespace engine{
                     float radius = glm::length(maxBounds - center);
                     modelPrimitive.batchBounds.push_back({glm::vec4(center, radius)});
                 }
-                primitives.push_back(modelPrimitive);
+                std::vector<glm::vec3> positions;
+                positions.reserve(modelPrimitive.vertexCount);
+                for(uint32_t i = modelPrimitive.firstVertex; i < modelPrimitive.firstVertex + modelPrimitive.vertexCount; i++) positions.push_back(vertices[i].position);
+                modelPrimitive.convexHull.Generate(positions);
+                primitives.push_back(std::move(modelPrimitive));
             }
         }
     }
@@ -330,14 +316,20 @@ namespace engine{
         if(bounds.empty()) bounds.push_back(glm::vec4(0.f));
         VkDeviceSize bufferSize = sizeof(glm::vec4) * bounds.size();
         EngineBuffer stagingBuffer{
-            engineDevice, sizeof(glm::vec4), static_cast<uint32_t>(bounds.size()),
-            VK_BUFFER_USAGE_TRANSFER_SRC_BIT, VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT | VK_MEMORY_PROPERTY_HOST_COHERENT_BIT
+            engineDevice, 
+            sizeof(glm::vec4), 
+            static_cast<uint32_t>(bounds.size()),
+            VK_BUFFER_USAGE_TRANSFER_SRC_BIT, 
+            VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT | VK_MEMORY_PROPERTY_HOST_COHERENT_BIT
         };
         stagingBuffer.map();
         stagingBuffer.writeToBuffer(bounds.data());
         batchBoundsBuffer = std::make_unique<EngineBuffer>(
-            engineDevice, sizeof(glm::vec4), static_cast<uint32_t>(bounds.size()),
-            VK_BUFFER_USAGE_STORAGE_BUFFER_BIT | VK_BUFFER_USAGE_TRANSFER_DST_BIT, VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT
+            engineDevice, 
+            sizeof(glm::vec4), 
+            static_cast<uint32_t>(bounds.size()),
+            VK_BUFFER_USAGE_STORAGE_BUFFER_BIT | VK_BUFFER_USAGE_TRANSFER_DST_BIT, 
+            VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT
         );
         engineDevice.copyBuffer(stagingBuffer.getBuffer(), batchBoundsBuffer->getBuffer(), bufferSize);
     }
@@ -372,7 +364,10 @@ namespace engine{
         auto* decoded = stbi_load_from_memory(
             reinterpret_cast<const stbi_uc*>(bytes),
             static_cast<int>(size),
-            &texture.width, &texture.height, &channels, STBI_rgb_alpha
+            &texture.width, 
+            &texture.height, 
+            &channels, 
+            STBI_rgb_alpha
         );
         if(!decoded) throw std::runtime_error("Failed to decode texture");
         texture.pixels.assign(decoded, decoded + texture.width * texture.height * 4);
